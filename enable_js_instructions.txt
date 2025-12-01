@@ -1,0 +1,24 @@
+HOW TO ENABLE JAVASCRIPT IN YOUR BROWSER:
+
+Chrome/Edge:
+1. Click the lock icon or info icon in the address bar
+2. Click "Site settings"
+3. Make sure JavaScript is set to "Allowed"
+4. Refresh the page
+
+Safari:
+1. Go to Safari > Preferences > Security
+2. Make sure "Enable JavaScript" is checked
+3. Refresh the page
+
+Firefox:
+1. Type about:config in the address bar
+2. Search for "javascript.enabled"
+3. Make sure it's set to "true"
+4. Refresh the page
+
+If JavaScript is already enabled, try:
+- Hard refresh: Cmd+Shift+R (Mac) or Ctrl+Shift+R (Windows)
+- Clear browser cache
+- Try a different browser
+- Check browser console (F12) for errors
